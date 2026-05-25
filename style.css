@@ -1,0 +1,52 @@
+body {
+  text-align: center;
+  font-family: "Comic Sans MS", Arial;
+  background: linear-gradient(#a0e9ff, #e0fff5);
+}
+
+#game {
+  width: 400px;
+  height: 300px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#4fc3f7, #0288d1);
+  border-radius: 15px;
+}
+
+/* Frog */
+#frog {
+  font-size: 32px;
+  position: absolute;
+  left: 80px;
+  bottom: 80px;
+  transition: transform 0.2s;
+}
+
+/* Lily Pad */
+.pad {
+  width: 90px;
+  height: 20px;
+  background: #2e7d32;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 60px;
+  right: 50px;
+  animation: movePad 3s linear infinite;
+}
+
+@keyframes movePad {
+  0% { right: -100px; }
+  100% { right: 400px; }
+}
+
+button {
+  margin-top: 15px;
+  padding: 14px 40px;
+  font-size: 18px;
+  border-radius: 10px;
+  background: #66bb6a;
+  border: none;
+  color: white;
+}
+

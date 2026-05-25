@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Don't Drop the Frog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐸 Don't Drop the Frog</h1>
+<p>Hold to squat. Release to jump.</p>
+<h2>Score: <span id="score">0</span></h2>
+
+<div id="game">
+  <div id="frog">🐸</div>
+  <div class="pad"></div>
+</div>
+
+<button
+  onmousedown="startHold()"
+  onmouseup="jump()"
+  ontouchstart="startHold()"
+  ontouchend="jump()">
+  HOLD
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
